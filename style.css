@@ -74,7 +74,7 @@ nav a:hover {
                                                                                 /* HOME PAGE */
 /* announcement banner */
 #announcement {
-    background-image: url("Images/texture.png");
+    background-image: url("images/texture.png");
     background-size: cover;
     background-position: center;
     padding: 50px;
@@ -222,7 +222,7 @@ main {
 
 /* banner with album title */
 #album-banner {
-    background-image: url("Images/vertebrae.png");
+    background-image: url("images/vertebrae.png");
     background-size: cover;
     background-position: center;
     padding: 30px;
